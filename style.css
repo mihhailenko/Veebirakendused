@@ -102,6 +102,15 @@ section#kast7 {
 }
 
 
+section#selgitus {
+    border: 2px solid lightgray;
+    width: 50%;
+    margin: 15px;
+    padding: 2%;
+    border-radius: 20px;
+    background-color: floralwhite;
+}
+
 /*************************NAV*************************/
 nav ul{
     list-style-type: none;
