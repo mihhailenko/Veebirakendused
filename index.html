@@ -56,6 +56,25 @@
             });
 
 
+            // menüü linkide vihjed
+            $('.vihjemull').mouseover(function (e) {
+                let mull = $(this).attr('title');
+                $(this).attr('title', '');
+                $('#vihje').remove();
+                $('body').append('<div id="vihje">' + mull + '</div>');
+                $('#vihje').css('top', e.pageY + 10);
+                $('#vihje').css('left', e.pageX + 15);
+                $('#vihje').fadeIn(200);
+            }).mousemove(function (e) {
+                $('#vihje').css('top', e.pageY + 10);
+                $('#vihje').css('left', e.pageX + 15);
+            }).mouseout(function () {
+                $(this).attr('title', $('#vihje').text());
+                $('#vihje').stop().fadeOut(200, function () {
+                    $(this).remove();
+                });
+            });
+
             start();
         });
 
@@ -85,12 +104,12 @@
 <nav>
     <ul>
         <li>
-            <a href="index.html">Kodu</a>
+            <a href="index.html" class="vihjemull" title="Avalehel saad proovida jQuery nuppe ja pilti liigutada">Kodu</a>
         </li>
-        <li><a href="tutvustus.html">Tutvustus</a></li>
-        <li><a href="lingid.html">Kasulikud lingid</a></li>
-        <li><a href="tood.html">Tööd</a></li>
-        <li><a href="meedia.html">Meedia</a></li>
+        <li><a href="tutvustus.html" class="vihjemull" title="Siin saad minu kohta lugeda ja leida mu kontaktiinfo">Tutvustus</a></li>
+        <li><a href="lingid.html" class="vihjemull" title="Siit leiad kasulikud lingid, nt HTMLi ja CSSi validaatorid ning Moodlei lingi">Kasulikud lingid</a></li>
+        <li><a href="tood.html" class="vihjemull" title="Siin on minu tunnitööd, nt tabelid ja küsimustikud">Tööd</a></li>
+        <li><a href="meedia.html" class="vihjemull" title="Siin on pildigalerii, video, kaart ja muusika">Meedia</a></li>
     </ul>
 </nav>
 <!--põhisisu-->

@@ -152,6 +152,17 @@ nav{
     margin: 10px;
 }
 
+#vihje {
+    position: absolute;
+    background-color: floralwhite;
+    color: black;
+    border: 1px solid orangered;
+    border-radius: 10px;
+    font-size: 14px;
+    max-width: 200px;
+    padding: 5px 10px;
+}
+
 main{
     margin-top: 20px;
 }
