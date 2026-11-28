@@ -1,0 +1,30 @@
+#jaljeriba {
+    background-color: lightgray;
+    margin: 10px;
+    padding: 10px;
+}
+
+#jaljeriba .ul_kujundus {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: inline;
+}
+
+#jaljeriba .li_kujundus {
+    display: inline;
+    float: none;
+}
+
+#jaljeriba a {
+    display: inline;
+    color: darkred;
+    text-decoration: none;
+    padding: 0;
+    border: 0;
+}
+
+#jaljeriba a:hover {
+    background-color: orangered;
+    color: white;
+}
